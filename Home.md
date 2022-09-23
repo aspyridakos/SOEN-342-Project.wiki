@@ -14,3 +14,4 @@ About our E-Learning platform!
 | Amin Boulemkahel     | dzamin12    | 40170405 | aminboulemkahel@gmail.com |
 | Oumar Barry          | oumbarry    | 40172989 | oum.barry99@gmail.com |
 | Koosha Gholipour     | Koosha-G    | 40176826 | Koosha.Gholipour@gmail.com |
+| Emma Amar            | emma-amar   | 40174184 | Emma.h.amar@gmail.com |
