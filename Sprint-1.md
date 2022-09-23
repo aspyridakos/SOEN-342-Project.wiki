@@ -1,6 +1,6 @@
 # Meeting #1 Date: Sept 20th, 2022 7:00 PM
 
-Attendees: Alexandra, Jaspreet, Adamo, Noah, Maxx, Amin, Oumar, Koosha
+Attendees: Alexandra, Jaspreet, Adamo, Noah, Maxx, Amin, Oumar, Koosha, Emma
 
 - First meeting of the team
 - Started compilation of e-learning platforms
@@ -8,7 +8,7 @@ Attendees: Alexandra, Jaspreet, Adamo, Noah, Maxx, Amin, Oumar, Koosha
 
 # Meeting #2 Date: Sept 21st, 2022 7:30 PM
 
-Attendees: Alexandra, Jaspreet, Adamo, Noah, Maxx, Amin, Oumar, Koosha
+Attendees: Alexandra, Jaspreet, Adamo, Noah, Maxx, Amin, Oumar, Koosha, Emma
 
 - Voted on which platforms we should do the comparative study on. Omnivox, Moodle, GradeSavers
 - Started Sprint 1 document
