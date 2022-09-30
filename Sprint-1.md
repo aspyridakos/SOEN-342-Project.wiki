@@ -44,4 +44,6 @@ Attendees: Alexandra, Jaspreet, Adamo, Noah, Amin, Oumar, Koosha, Emma
 - Created milestones in GitHub
 - Adding issues to accurately show everyone's effort in work
 - Created `sprint1` branch and added sprint 1 documentation
+- Merged branch to `main`
+- Uploaded document to Moodle with link to GitHub
 
