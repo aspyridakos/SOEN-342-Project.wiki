@@ -32,3 +32,16 @@ Attendees: Alexandra, Adamo, Oumar, Koosha
     - Admins have access to a bank of tutors qualified to help students with disabilities
     - Students with hearing impairments can take courses with ASL (american sign language) certified tutors
 
+# Meeting #4 Date: Sept 30th, 2022 2:45 PM
+
+Attendees: Alexandra, Jaspreet, Adamo, Noah, Amin, Oumar, Koosha, Emma
+
+- Looked over project submission to verify deliverables
+  - Features done
+  - Accounts requirements done
+  - Request system requirements done
+  - Elicitation techniques done
+- Created milestones in GitHub
+- Adding issues to accurately show everyone's effort in work
+- Created `sprint1` branch and added sprint 1 documentation
+
