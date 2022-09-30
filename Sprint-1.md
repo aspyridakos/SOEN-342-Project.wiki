@@ -46,4 +46,5 @@ Attendees: Alexandra, Jaspreet, Adamo, Noah, Amin, Oumar, Koosha, Emma
 - Created `sprint1` branch and added sprint 1 documentation
 - Merged branch to `main`
 - Uploaded document to Moodle with link to GitHub
+- Sprint one done
 
