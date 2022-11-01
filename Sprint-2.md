@@ -1,5 +1,5 @@
 # Meeting 5: November 3rd, 2022
-Attendees: Jaspreet, Adamo, Amin, Koosha, Max, Noah, Oumar
+Attendees: Jaspreet, Adamo, Amin, Koosha, Max, Noah, Oumar, Alexandra
 
 - Final review of deliverable 2
 - Went over each section and ensured its quality
