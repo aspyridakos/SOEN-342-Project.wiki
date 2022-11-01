@@ -1,4 +1,4 @@
-# Meeting #5 Date: November 3rd, 2022
+# Meeting #5 Date: November 1st, 2022
 Attendees: Jaspreet, Adamo, Amin, Koosha, Max, Noah, Oumar, Alexandra
 
 - Final review of deliverable 2
