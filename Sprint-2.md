@@ -1,7 +1,7 @@
 # Meeting 5: November 3rd, 2022
 Attendees: Jaspreet, Adamo, Amin, Koosha, Max, Noah, Oumar
 
-Final review of deliverable 2
-Went over each section and ensured its quality
-Fixed formatting and corrected grammar mistakes
-Added references from work in all sections of the document
+- Final review of deliverable 2
+- Went over each section and ensured its quality
+- Fixed formatting and corrected grammar mistakes
+- Added references from work in all sections of the document
